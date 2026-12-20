@@ -1,0 +1,6 @@
+{
+  // Study project: no automatic code suggestions
+  "github.copilot.enable": { "*": false },
+  "github.copilot.nextEditSuggestions.enabled": false,
+  "editor.inlineSuggest.enabled": false
+}
